@@ -1,22 +1,22 @@
 List of projects that will let you do replication from MySQL to Kafka.
 
-sqlstream:
+* sqlstream  
  https://github.com/pyr/sqlstream
 
-databus:
+* databus  
  https://github.com/linkedin/databus
 
-aesop:
+* aesop  
  https://github.com/Flipkart/aesop
 
-mypipe:
+* mypipe  
  https://github.com/mardambey/mypipe
 
-Tungsten Replicator:
+* Tungsten Replicator  
  https://code.google.com/p/tungsten-replicator
 
-Open Replicator:
+* Open Replicator  
 https://code.google.com/p/open-replicator/
 
-mysql-binlog-connector-java:
+* mysql-binlog-connector-java  
  https://github.com/shyiko/mysql-binlog-connector-java
