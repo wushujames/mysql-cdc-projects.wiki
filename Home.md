@@ -16,7 +16,7 @@ Tungsten Replicator:
  https://code.google.com/p/tungsten-replicator
 
 Open Replicator:
- https://code.google.com/p/open-replicator/
+https://code.google.com/p/open-replicator/
 
 mysql-binlog-connector-java:
  https://github.com/shyiko/mysql-binlog-connector-java
