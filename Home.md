@@ -12,4 +12,4 @@ mypipe                       | https://github.com/mardambey/mypipe              
 Tungsten Replicator          |  https://code.google.com/p/tungsten-replicator         | Reads from MySQL and replicates to its own log structure. Allows plugging in your own code to process the events however you want. Open source component of [Continuent](http://www.continuent.com/solutions), a commercial company that does database replication.
 Open Replicator              | https://code.google.com/p/open-replicator/             | Library that parses MySQL binary logs and calls your code to process them. Does not seem to be maintained.
 mysql-binlog-connector-java  |  https://github.com/shyiko/mysql-binlog-connector-java | Library that parses MySQL binary logs and calls your code to process them. Fork/rewrite of Open Replicator. Has tests.
-
+python-mysql-replication     | https://github.com/noplay/python-mysql-replication     | Pure python library that parses MySQL binary logs and lets you process the replication events. Basically, the python equivalent of mysql-binlog-connector-java
