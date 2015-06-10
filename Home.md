@@ -5,7 +5,7 @@ List of projects that will let you do replication from MySQL to Kafka.
 
 Project name                 | Site                                                   | Description
 -----------------------------|--------------------------------------------------------|-------------
-sqlstream                    | https://github.com/pyr/sqlstream                       | Directly maps MySQL events to JSON, with no interpretation. Written in Java. Replicates to Kafka.
+recordbus                    | https://github.com/pyr/recordbus                       | Directly maps MySQL events to JSON, with no interpretation. Written in Java. Replicates to Kafka.
 databus                      |  https://github.com/linkedin/databus                   | Precursor to Kafka. Reads from MySQL and Oracle, and replicates to its own log structure. In production use at LinkedIn. No Kafka integration. Uses Open Replicator.
 aesop                        | https://github.com/Flipkart/aesop                      | Built on top of Databus. In production use at http://www.flipkart.com/. Allows you to plug in your own code to transform/process the MySQL events.
 mypipe                       | https://github.com/mardambey/mypipe                    | Reads MySQL event stream, and emits events corresponding to INSERTs, DELETEs, UPDATEs. Written in Scala. Emits Avro to Kafka.
