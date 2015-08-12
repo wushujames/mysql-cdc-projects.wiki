@@ -13,3 +13,4 @@ Tungsten Replicator          |  https://code.google.com/p/tungsten-replicator   
 Open Replicator              | https://code.google.com/p/open-replicator/             | Library that parses MySQL binary logs and calls your code to process them. Does not seem to be maintained.
 mysql-binlog-connector-java  |  https://github.com/shyiko/mysql-binlog-connector-java | Library that parses MySQL binary logs and calls your code to process them. Fork/rewrite of Open Replicator. Has tests.
 python-mysql-replication     | https://github.com/noplay/python-mysql-replication     | Pure python library that parses MySQL binary logs and lets you process the replication events. Basically, the python equivalent of mysql-binlog-connector-java
+Maxwell                      | https://github.com/zendesk/maxwell                     | Reads MySQL event stream, output events as JSON.  Parses ALTER/CREATE TABLE/etc statements to keep schema in sync.  Written in java.  
