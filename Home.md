@@ -14,3 +14,4 @@ Open Replicator              | https://code.google.com/p/open-replicator/       
 mysql-binlog-connector-java  |  https://github.com/shyiko/mysql-binlog-connector-java | Library that parses MySQL binary logs and calls your code to process them. Fork/rewrite of Open Replicator. Has tests.
 python-mysql-replication     | https://github.com/noplay/python-mysql-replication     | Pure python library that parses MySQL binary logs and lets you process the replication events. Basically, the python equivalent of mysql-binlog-connector-java
 Maxwell                      | https://github.com/zendesk/maxwell                     | Reads MySQL event stream, output events as JSON.  Parses ALTER/CREATE TABLE/etc statements to keep schema in sync.  Written in java.  
+kafka-mysql-connector        | https://github.com/wushujames/kafka-mysql-connector    | A plugin for [Kafka Connect](http://kafka.apache.org/090/documentation.html#connect). Uses Maxwell to replicate MySQL to Kafka.
