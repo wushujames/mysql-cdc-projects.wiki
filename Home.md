@@ -21,3 +21,4 @@ Tungsten Replicator          |  https://github.com/continuent/tungsten-replicato
 wombat                       | https://github.com/TiVo/wombat                         | Uses mysql-binlog-connector-java, outputs JSON to Kafka.
 ~~kafka-mysql-connector~~        | ~~https://github.com/wushujames/kafka-mysql-connector~~    | ~~A plugin for [Kafka Connect](http://kafka.apache.org/090/documentation.html#connect). Uses Maxwell to replicate MySQL to Kafka.~~
 Debezium                     | http://debezium.io                                     | Replicates from MySQL to Kafka. Uses mysql-binlog-connector-java. Kafka Connector. A funded project supported by Redhat with employees working on it full time.
+php-mysql-replication        | https://github.com/krowinski/php-mysql-replication     | Pure PHP Implementation of MySQL replication protocol. This allow you to receive event like insert, update, delete with their data and raw SQL queries.
