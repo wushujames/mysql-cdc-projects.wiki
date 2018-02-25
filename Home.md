@@ -12,6 +12,7 @@ Lapidus | https://github.com/JarvusInnovations/lapidus | Streams data from MySQL
 Maxwell                      | https://github.com/zendesk/maxwell                     | Reads MySQL event stream, output events as JSON.  Parses ALTER/CREATE TABLE/etc statements to keep schema in sync.  Written in java. Well maintained.
 mypipe                       | https://github.com/mardambey/mypipe                    | Reads MySQL event stream, and emits events corresponding to INSERTs, DELETEs, UPDATEs. Written in Scala. Emits Avro to Kafka.
 mysql-binlog-connector-java  |  https://github.com/shyiko/mysql-binlog-connector-java | Library that parses MySQL binary logs and calls your code to process them. Fork/rewrite of Open Replicator. Has tests.
+mysql_streamer               |  https://github.com/Yelp/mysql_streamer                | MySQLStreamer is a database change data capture and publish system. It’s responsible for capturing each individual database change, enveloping them into messages and publishing to Kafka.
 oltp-cdc-olap                | https://github.com/xmlking/nifi-examples/tree/master/oltp-cdc-olap | Uses Maxwell to replicate to Apache Nifi.
 Open Replicator              | https://code.google.com/p/open-replicator/             | Library that parses MySQL binary logs and calls your code to process them. Does not seem to be maintained.
 Project name                 | Site                                                   | Description
