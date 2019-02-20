@@ -15,6 +15,7 @@ mysql-binlog-connector-java  |  https://github.com/shyiko/mysql-binlog-connector
 mysql_streamer               |  https://github.com/Yelp/mysql_streamer                | MySQLStreamer is a database change data capture and publish system. It’s responsible for capturing each individual database change, enveloping them into messages and publishing to Kafka.
 oltp-cdc-olap                | https://github.com/xmlking/nifi-examples/tree/master/oltp-cdc-olap | Uses Maxwell to replicate to Apache Nifi.
 Open Replicator              | https://code.google.com/p/open-replicator/             | Library that parses MySQL binary logs and calls your code to process them. Does not seem to be maintained.
+Canal                        | https://github.com/alibaba/canal                       | Alibaba Open Source Solution for MySQL binlog event parse and consumer
 Project name                 | Site                                                   | Description
 python-mysql-replication     | https://github.com/noplay/python-mysql-replication     | Pure python library that parses MySQL binary logs and lets you process the replication events. Basically, the python equivalent of mysql-binlog-connector-java
 recordbus                    | https://github.com/pyr/recordbus                       | Directly maps MySQL events to JSON, with no interpretation. Written in Java. Replicates to Kafka.
