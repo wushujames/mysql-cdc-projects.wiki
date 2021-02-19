@@ -5,6 +5,7 @@ List of projects that will let you do replication from MySQL to Kafka.
 
 Project name                 | Site                                                   | Description
 -----------------------------|--------------------------------------------------------|-------------
+debezium                     | https://debezium.io                                    |  Debezium is an open source distributed platform for change data capture.
 aesop                        | https://github.com/Flipkart/aesop                      | Built on top of Databus. In production use at http://www.flipkart.com/. Allows you to plug in your own code to transform/process the MySQL events.
 databus                      |  https://github.com/linkedin/databus                   | Precursor to Kafka. Reads from MySQL and Oracle, and replicates to its own log structure. In production use at LinkedIn. No Kafka integration. Uses Open Replicator.
 FlexCDC                      | http://github.com/greenlion/swanhart-tools/            | FlexCDC is a daemon which reads a MySQL replication stream and sends records to log tables or plugins.  Supports transactions and ALTER table to keep the log tables in DDL sync with the MySQL server.
