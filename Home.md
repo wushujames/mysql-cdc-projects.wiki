@@ -5,7 +5,7 @@ List of projects that will let you do replication from MySQL to Kafka.
 
 Project name                 | Site                                                   | Description
 -----------------------------|--------------------------------------------------------|-------------
-debezium                     | https://debezium.io                                    |  Debezium is an open-source distributed platform for change data capture.
+debezium                     | https://debezium.io                                    |  Debezium is an open-source distributed platform for change data capture. Replicates from MySQL to Kafka. Uses mysql-binlog-connector-java. Kafka Connector. A funded project supported by Redhat with employees working on it full-time.
 Airbyte                      | https://docs.airbyte.io/integrations/sources/mysql#change-data-capture-cdc | Airbyte is an open-source EL(T) platform that helps you replicate your data in your warehouses, lakes, and databases.
 aesop                        | https://github.com/Flipkart/aesop                      | Built on top of Databus. In production use at http://www.flipkart.com/. Allows you to plug in your own code to transform/process the MySQL events.
 databus                      |  https://github.com/linkedin/databus                   | Precursor to Kafka. Reads from MySQL and Oracle, and replicates to its own log structure. In production use at LinkedIn. No Kafka integration. Uses Open Replicator.
@@ -25,6 +25,5 @@ recordbus                    | https://github.com/pyr/recordbus                 
 Tungsten Replicator          |  https://github.com/continuent/tungsten-replicator         | Reads from MySQL and replicates to its own log structure. Allows plugging in your own code to process the events however you want. Open-source component of [Continuent](http://www.continuent.com/solutions), a commercial company that does database replication.
 wombat                       | https://github.com/TiVo/wombat                         | Uses mysql-binlog-connector-java, outputs JSON to Kafka.
 ~~kafka-mysql-connector~~        | ~~https://github.com/wushujames/kafka-mysql-connector~~    | ~~A plugin for [Kafka Connect](http://kafka.apache.org/090/documentation.html#connect). Uses Maxwell to replicate MySQL to Kafka.~~
-Debezium                     | http://debezium.io                                     | Replicates from MySQL to Kafka. Uses mysql-binlog-connector-java. Kafka Connector. A funded project supported by Redhat with employees working on it full-time.
 php-mysql-replication        | https://github.com/krowinski/php-mysql-replication     | Pure PHP Implementation of MySQL replication protocol. This allows you to receive event like insert, update, delete with their data and raw SQL queries.
 StreamSets Data Collector    | https://streamsets.com/products/sdc/                   | Pipelines that can be configured to continuously ingest data from any number of tables in a relational database (using JDBC).
