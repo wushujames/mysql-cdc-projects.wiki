@@ -13,7 +13,8 @@ FlexCDC                      | http://github.com/greenlion/swanhart-tools/      
 Lapidus | https://github.com/JarvusInnovations/lapidus | Streams data from MySQL, PostgreSQL, and MongoDB as newline delimited JSON. Can be run as a daemon or included as a Node.js module.
 Maxwell                      | https://github.com/zendesk/maxwell                     | Reads MySQL event stream, output events as JSON.  Parses ALTER/CREATE TABLE/etc statements to keep schema in sync.  Written in java. Well maintained.
 mypipe                       | https://github.com/mardambey/mypipe                    | Reads MySQL event stream, and emits events corresponding to INSERTs, DELETEs, UPDATEs. Written in Scala. Emits Avro to Kafka.
-MySqlCdc                     | https://github.com/rusuly/MySqlCdc                     | MySQL binlog Change Data Capture (CDC) connector for .NET and .NET Core. The lib is based on mysql-binlog-connector-java.
+mysql_cdc                    | https://github.com/rusuly/mysql_cdc                    | MySQL binlog Change Data Capture (CDC) connector for Rust.
+MySqlCdc                     | https://github.com/rusuly/MySqlCdc                     | MySQL binlog Change Data Capture (CDC) connector for .NET. The lib is based on mysql-binlog-connector-java.
 mysql-binlog-connector-java  |  https://github.com/shyiko/mysql-binlog-connector-java | Library that parses MySQL binary logs and calls your code to process them. Fork/rewrite of Open Replicator. Has tests.
 mysql_streamer               |  https://github.com/Yelp/mysql_streamer                | MySQLStreamer is a database change data capture and publish system. It’s responsible for capturing each individual database change, enveloping them into messages, and publishing to Kafka.
 oltp-cdc-olap                | https://github.com/xmlking/nifi-examples/tree/master/oltp-cdc-olap | Uses Maxwell to replicate to Apache Nifi.
